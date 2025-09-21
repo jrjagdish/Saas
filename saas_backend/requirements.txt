@@ -1,0 +1,19 @@
+# --- Web Framework ---
+fastapi==0.115.0
+uvicorn[standard]==0.30.1
+
+# --- Supabase ---
+supabase==2.5.0
+
+# --- Image Processing ---
+Pillow==10.4.0
+
+# --- URL Shortener ---
+pyshorteners==1.0.1
+
+# --- PDF Handling ---
+PyPDF2==3.0.1
+
+# --- Optional utilities ---
+python-dotenv==1.0.1   # for .env file loading
+httpx==0.27.0          # async HTTP client (better than requests for FastAPI)
